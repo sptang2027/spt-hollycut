@@ -78,8 +78,8 @@ spt-hollycut/
 <details>
 <summary>🕰️ 项目演进记录：从独立全栈 Web 应用到开源 Agent Skill</summary>
 
-- **第一阶段（早期 Web 应用）**：最初开发为独立在线产品 **Hollywood Cut（[hollycut.sptang.uno](https://hollycut.sptang.uno)）**，围绕好莱坞片场幕后抓拍场景定制了 Klein Blue × Jazz & Western 视觉界面与完整生成链路（早期曾配套后端与生图代理）。
-- **第二阶段（归档展示 + BYOK 自带 Key）**：项目停止商业化维护后，原 Web 应用源码保留为私有仓库，线上网页转为**归档展示站**——保留完整 UI 与拖拽体验，访客可通过自带 Gemini / OpenAI / KIE API Key 在浏览器试玩。
+- **第一阶段（早期 Web 应用）**：最初开发为独立在线产品 **Hollywood Cut（[hollycut.sptang.uno](https://hollycut.sptang.uno)）**，围绕好莱坞片场幕后抓拍场景定制了复古视觉界面与完整生成链路（早期曾配套后端与生图代理）。
+- **第二阶段（轻量展示站 + 自带 Key 试玩）**：项目停止商业化维护后，原 Web 工程源码保持私有，关闭后端数据库，线上网页转为**轻量无存储展示站**——无需注册即可直接体验完整 UI 与拖拽上传，访客可通过自带 Gemini / OpenAI / KIE API Key 在浏览器试玩（不带云端影库存储，即用即走）。
 - **第三阶段（演进为开源 Agent Skill）**：随着 Agent Skill 生态成熟，将核心创作工作流、参数收集逻辑与胶片级片场提示词完整抽离为本仓库 **`spt-hollycut`**，免配密钥即可在本地任意 Agent 中复用。
 
 </details>

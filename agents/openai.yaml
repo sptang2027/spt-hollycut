@@ -1,0 +1,4 @@
+interface:
+  display_name: "hollycut"
+  short_description: "根据参考照片制作电影片场合影，逐步补齐电影、张数、比例和指定人物"
+  default_prompt: "用 hollycut 帮我制作这张图片，逐步询问缺少的信息。"

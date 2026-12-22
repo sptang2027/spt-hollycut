@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="58%" stop-color="#F1F5FB"/>
+      <stop offset="100%" stop-color="#E4ECF8"/>
+    </linearGradient>
+    <linearGradient id="slate" x1="780" y1="30" x2="1130" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#002FA7"/>
+      <stop offset="100%" stop-color="#0A1F5C"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="280" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <!-- Top 1960s studio stripe -->
+    <rect x="0" y="0" width="210" height="5" fill="#FF4500"/>
+    <rect x="210" y="0" width="990" height="5" fill="#002FA7"/>
+
+    <!-- Subtle orbital rings -->
+    <circle cx="945" cy="140" r="245" stroke="#002FA7" stroke-opacity="0.08" stroke-width="1.2"/>
+    <circle cx="945" cy="140" r="192" stroke="#002FA7" stroke-opacity="0.11" stroke-width="1.2" stroke-dasharray="5 6"/>
+
+    <!-- 4-point retro star -->
+    <path d="M645 64 L650 75 L661 80 L650 85 L645 96 L640 85 L629 80 L640 75 Z" fill="#FF4500"/>
+
+    <!-- Left typography -->
+    <rect x="64" y="48" width="126" height="28" rx="6" fill="#FF4500"/>
+    <text x="127" y="67" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6">AGENT SKILL</text>
+    <text x="206" y="67" fill="#475569" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.4">BY @SPTANG2027</text>
+
+    <text x="62" y="150" fill="#002FA7" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="-1.6">spt-hollycut</text>
+    <text x="64" y="192" fill="#1E293B" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, sans-serif" font-size="22" font-weight="600">好莱坞片场幕后探班合影 Agent Skill</text>
+    <text x="64" y="228" fill="#64748B" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="0.4">Model-Agnostic · Original Face &amp; Outfit · Vision3 500T Film Grain</text>
+
+    <!-- Right 1960s angled Hollywood clapperboard card -->
+    <g transform="translate(778 44) rotate(-3 175 96)">
+      <!-- Offset signal-orange shadow -->
+      <rect x="8" y="8" width="344" height="192" rx="14" fill="#FF4500" fill-opacity="0.92"/>
+      <!-- Main Klein-Blue slate -->
+      <rect x="0" y="0" width="344" height="192" rx="14" fill="url(#slate)" stroke="#FAF9F6" stroke-width="2"/>
+      <!-- Clapper header bar with diagonal stripes -->
+      <rect x="14" y="14" width="316" height="30" rx="5" fill="#FAF9F6"/>
+      <polygon points="32,14 58,14 44,44 18,44" fill="#002FA7"/>
+      <polygon points="84,14 110,14 96,44 70,44" fill="#002FA7"/>
+      <polygon points="136,14 162,14 148,44 122,44" fill="#FF4500"/>
+      <polygon points="188,14 214,14 200,44 174,44" fill="#002FA7"/>
+      <polygon points="240,14 266,14 252,44 226,44" fill="#002FA7"/>
+      <polygon points="292,14 318,14 304,44 278,44" fill="#FF4500"/>
+
+      <!-- Camera aperture emblem on left -->
+      <circle cx="80" cy="118" r="44" fill="#FAF9F6"/>
+      <circle cx="80" cy="118" r="32" fill="none" stroke="#002FA7" stroke-width="4"/>
+      <circle cx="80" cy="118" r="14" fill="#FF4500"/>
+      <circle cx="80" cy="118" r="6" fill="#FAF9F6"/>
+
+      <!-- Viewfinder telemetry on right -->
+      <path d="M150 74 H164 M150 74 V88" stroke="#7AE5C2" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M312 74 H298 M312 74 V88" stroke="#7AE5C2" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M150 162 H164 M150 162 V148" stroke="#7AE5C2" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M312 162 H298 M312 162 V148" stroke="#7AE5C2" stroke-width="2.2" stroke-linecap="round"/>
+
+      <text x="168" y="96" fill="#FAF9F6" font-family="'SF Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.2">PROD · 500T</text>
+      <text x="168" y="120" fill="#B8D4FF" font-family="'SF Mono', Menlo, monospace" font-size="12" letter-spacing="0.8">01 · SET SNAP</text>
+      <text x="168" y="139" fill="#B8D4FF" font-family="'SF Mono', Menlo, monospace" font-size="12" letter-spacing="0.8">02 · FACE LOCK</text>
+      <text x="168" y="158" fill="#7AE5C2" font-family="'SF Mono', Menlo, monospace" font-size="12" letter-spacing="0.8">03 · F/1.2 DOF</text>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#CBD5E1" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+</svg>

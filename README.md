@@ -16,47 +16,52 @@
 
 以下样片均由同款人像参考图生成，支持按需指定 **16:9 / 4:3 / 3:4 / 9:16** 比例、景深与同框演员：
 
-<p align="center">
-  <img src="assets/examples/00-western-panavision-16x9.jpg" width="68%" alt="16:9 经典西部片场 Panavision 胶片机幕后合影" />
-  <br />
-  <sub><strong>16:9 宽银幕片场</strong> · 经典西部小镇 × Panavision 胶片摄影机幕后探班</sub>
-</p>
-
-<br />
+<div align="center">
 
 <table>
   <tr>
-    <td align="center" width="33.3%">
+    <td align="center" width="690">
+      <img src="assets/examples/00-western-panavision-16x9.jpg" width="640" alt="16:9 经典西部片场 Panavision 胶片机幕后合影" /><br />
+      <sub><strong>16:9 宽银幕片场</strong> · 西部小镇 × Panavision 胶片机探班</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/01-les-miserables-9x16.jpg" width="180" alt="9:16 悲惨世界片场幕后合影" /><br />
-      <sub><strong>9:16</strong> · 《悲惨世界》街景片场</sub>
+      <sub><strong>9:16</strong> · 《悲惨世界》片场</sub>
     </td>
-    <td align="center" width="33.3%">
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/02-better-call-saul-9x16.jpg" width="180" alt="9:16 风骚律师沙漠公路片场合影" /><br />
-      <sub><strong>9:16</strong> · 《风骚律师》沙漠外景</sub>
+      <sub><strong>9:16</strong> · 《风骚律师》外景</sub>
     </td>
-    <td align="center" width="33.3%">
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/03-captain-america-9x16.jpg" width="180" alt="9:16 复仇者联盟美国队长树林片场合影" /><br />
-      <sub><strong>9:16</strong> · 《复联：无限战争》外景摇臂</sub>
+      <sub><strong>9:16</strong> · 《复联3》树林片场</sub>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td align="center" width="33.3%">
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/04-ironman-strange-9x16.jpg" width="180" alt="9:16 钢铁侠与奇异博士绿幕片场合影" /><br />
-      <sub><strong>9:16</strong> · 漫威绿幕摄影棚探班</sub>
+      <sub><strong>9:16</strong> · 漫威绿幕片场</sub>
     </td>
-    <td align="center" width="33.3%">
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/05-dark-knight-9x16.jpg" width="180" alt="9:16 蝙蝠侠黑暗骑士雪景片场合影" /><br />
-      <sub><strong>9:16</strong> · 《蝙蝠侠：黑暗骑士》雪街片场</sub>
+      <sub><strong>9:16</strong> · 《黑暗骑士》雪街</sub>
     </td>
-    <td align="center" width="33.3%">
+    <td align="center" valign="top" width="230">
       <img src="assets/examples/06-french-cinema-9x16.jpg" width="180" alt="9:16 法式胶片秋林片场合影" /><br />
-      <sub><strong>9:16</strong> · 法式胶片秋林片场</sub>
+      <sub><strong>9:16</strong> · 法式秋林片场</sub>
     </td>
   </tr>
 </table>
+
+</div>
 
 ## ✨ 核心特色
 

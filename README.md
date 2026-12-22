@@ -133,4 +133,4 @@ spt-hollycut/
 
 ## 📄 开源协议
 
-本项目基于 [MIT License](LICENSE) 开源。如果这个 Skill 对你有帮助，欢迎顺手点个 Star 支持一下。
+本项目基于 [MIT License](LICENSE) 开源。

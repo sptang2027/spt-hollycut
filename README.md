@@ -12,6 +12,47 @@
 
 **`spt-hollycut`** 是一个模型无关的 **Agent Skill**，能将你上传的人物参考照制作成**高度写实的好莱坞电影片场幕后探班合影**——严格锁定上传人物的面部特征与原着装，结合所选影片的经典场景、戏服扮相、摄影机/灯架/轨道车等片场痕迹，以及 Kodak Vision3 500T 胶片颗粒质感。
 
+## 🎬 成片展示（16:9 宽银幕 & 9:16 竖屏片场探班）
+
+以下样片均由同款人像参考图生成，支持按需指定 **16:9 / 4:3 / 3:4 / 9:16** 比例、景深与同框演员：
+
+<p align="center">
+  <img src="assets/examples/00-western-panavision-16x9.jpg" width="100%" alt="16:9 经典西部片场 Panavision 胶片机幕后合影" />
+  <br />
+  <sub><strong>16:9 宽银幕片场</strong> · 经典西部小镇 × Panavision 胶片摄影机幕后探班</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/01-les-miserables-9x16.jpg" width="100%" alt="9:16 悲惨世界片场幕后合影" /><br />
+      <sub><strong>9:16</strong> · 《悲惨世界》街景片场</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/02-better-call-saul-9x16.jpg" width="100%" alt="9:16 风骚律师沙漠公路片场合影" /><br />
+      <sub><strong>9:16</strong> · 《风骚律师》沙漠外景</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/03-captain-america-9x16.jpg" width="100%" alt="9:16 复仇者联盟美国队长树林片场合影" /><br />
+      <sub><strong>9:16</strong> · 《复联：无限战争》外景摇臂</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/04-ironman-strange-9x16.jpg" width="100%" alt="9:16 钢铁侠与奇异博士绿幕片场合影" /><br />
+      <sub><strong>9:16</strong> · 漫威绿幕摄影棚探班</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/05-dark-knight-9x16.jpg" width="100%" alt="9:16 蝙蝠侠黑暗骑士雪景片场合影" /><br />
+      <sub><strong>9:16</strong> · 《蝙蝠侠：黑暗骑士》雪街片场</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <img src="assets/examples/06-french-cinema-9x16.jpg" width="100%" alt="9:16 法式胶片秋林片场合影" /><br />
+      <sub><strong>9:16</strong> · 法式胶片秋林片场</sub>
+    </td>
+  </tr>
+</table>
+
 ## ✨ 核心特色
 
 - **模型无关，零 API Key 依赖**：直接调用当前 Agent 自带的参考图生图能力（支持 Antigravity、Claude Code、Codex、Cursor 等），也可只输出整理好的完整创作指令。
@@ -71,6 +112,7 @@ spt-hollycut/
 ├── agents/
 │   └── openai.yaml              # OpenAI / Codex 技能展示元数据
 └── assets/
+    ├── examples/                # 16:9 与 9:16 实拍风成片展示样片
     ├── film-set-prompt.txt      # 完整电影片场探班合影提示词模板
     └── readme/hero.svg          # 仓库头图
 ```
